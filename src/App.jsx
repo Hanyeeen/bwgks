@@ -10,6 +10,9 @@ function App() {
         React + Vite + Tailwind css 환경이 준비되었습니다.
         한예은이 만든 앱입니다.
       </p>
+      <p className="text-slate-600">
+        배화여자대학교
+      </p>
       <button
         type="button"
         className="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 font-medium text-white hover:bg-blue-700"
